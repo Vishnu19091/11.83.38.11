@@ -326,7 +326,8 @@ public class Practice {
 //        reverseWord("hello world");
 //        checkAnagram("listen", "silent");
 //        characterFreq("banana");
-        rotateArr(new int[] {1,2,3,4,5}, 4);
+//        rotateArr(new int[] {1,2,3,4,5}, 4);
+        System.out.println(3/2);
     }
 
 }
